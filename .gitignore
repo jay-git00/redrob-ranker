@@ -1,0 +1,25 @@
+# Ignore dataset files
+candidates.jsonl
+*.jsonl
+*.json
+*.docx
+*.doc
+*.zip
+*.tar.gz
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment files
+.env
+venv/
+.venv/
+env/
+
+# Excel / CSV data that shouldn't be public
+*.xlsx
+# but keep the final submission.csv and submission.xlsx since they are deliverables!
+# !submission.csv
+# !submission.xlsx
